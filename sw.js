@@ -1,6 +1,6 @@
 // Собирается автоматически: список файлов и версия подставляются при сборке.
-const VERSION = '8c326952b98d';
-const FILES = ["./","config.js","decode.worker-BeRjkjVg.js","icon-180.png","icon-192.png","icon-512.png","icon-mask.png","index-CwQk8p62.css","index-Dm2UR1LZ.js","jetbrains-mono-latin-700-normal-BYuf6tUa.woff2","jetbrains-mono-latin-700-normal-D3wTyLJW.woff","manifest.webmanifest","zxing_reader-DphUacma.wasm"];
+const VERSION = '76fbb1d34cd9';
+const FILES = ["./","config.js","decode.worker-BeRjkjVg.js","icon-180.png","icon-192.png","icon-512.png","icon-mask.png","index-C8YxjQUj.css","index-CunsS38Y.js","jetbrains-mono-latin-700-normal-BYuf6tUa.woff2","jetbrains-mono-latin-700-normal-D3wTyLJW.woff","manifest.webmanifest","zxing_reader-DphUacma.wasm"];
 const CACHE = 'sn-scanner-' + VERSION;
 const ROOT = new URL('./', self.location).href;
 const abs = (p) => new URL(p, ROOT).href;
